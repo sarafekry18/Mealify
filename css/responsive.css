@@ -1,0 +1,206 @@
+/*media query*/
+@media screen and (max-width:662px) {
+    .home-sec .container .home-content {
+        width: 100%;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .navbar ul {
+        opacity: 0;
+
+    }
+
+    header i {
+        margin-right: 70px;
+    }
+
+    .btns {
+        margin: auto;
+
+    }
+
+    .home-sec .container .home-image {
+        width: 100%;
+
+    }
+
+    .home-sec .div {
+        flex-direction: column-reverse;
+    }
+
+    .container-nav {
+        width: 90%;
+        margin: auto
+    }
+
+    .container {
+        width: 90%;
+        margin: auto
+    }
+
+    /*************************/
+    /***chefs***/
+    .chef-card {
+        width: 100% !important;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    .chefs .cards {
+        gap: 30px;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .chef-card {
+        width: 100%;
+    }
+
+    /********************************************/
+    /******pics******/
+    picture {
+        width: 100%;
+
+    }
+
+    .item1 {
+        width: 100%;
+
+    }
+
+    .item2 {
+        width: 100%;
+
+    }
+
+    /*footer*/
+    .about-footer {
+        width: 100%;
+    }
+
+    .subscribe {
+        width: 100%;
+
+    }
+
+    .touch {
+        width: 100%;
+
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .chef-card {
+        width: 90%;
+    }
+
+    .gallery-photos {
+        flex-direction: column;
+    }
+
+    .divaya {
+        width: 100%;
+    }
+
+    .contact-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .item1,
+    .item2 {
+        width: 100%;
+    }
+
+    .form-upper {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .form-name,
+    .form-gmail {
+        width: 100%;
+    }
+
+    .form-lower input,
+    .form-lower textarea {
+        width: 100%;
+    }
+
+    .enter input {
+        width: 74%;
+    }
+    
+    .enter {
+        margin-bottom: 20px;
+    }
+    
+    
+    
+    
+    .lists {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .footer .part {
+        flex-direction: column;
+        
+    }
+    
+    .touch ul {
+        padding-left: 0;
+    }
+}
+
+@media (min-width: 662px) and (max-width: 991px) {
+    .chef-card {
+        width: 45%;
+    }
+    
+    
+    .cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .gallery-photos {
+        flex-wrap: wrap;
+    }
+    
+    .divaya {
+        width: 48%;
+    }
+    
+    .form-upper {
+        flex-direction: row;
+        gap: 20px;
+    }
+    
+    .form-name,
+    .form-gmail {
+        width: 48%;
+    }
+    
+    .navbar ul {
+        opacity: 0;
+        
+    }
+    
+    header i {
+        margin-right: 70px;
+    }
+    .enter input {
+
+        width: 74%;
+    }
+}
